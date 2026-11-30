@@ -43,8 +43,8 @@
 /* PANGEA: only logo ink colors transition; the header background stays unchanged. */
 .logo-transition{position:relative;display:block;flex-shrink:0;line-height:0;background:transparent;isolation:isolate}
 .logo-transition .brand-logo{display:block;background:transparent!important;mix-blend-mode:normal}
-.logo-transition .brand-logo-original{background:transparent!important;position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain;opacity:1;animation:pangeaLogoFade 60s linear infinite;pointer-events:none}
-@keyframes pangeaLogoFade{0%{opacity:1}8.333333%{opacity:0}100%{opacity:0}}
+.logo-transition .brand-logo-original{background:transparent!important;position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain;opacity:1;animation:pangeaLogoFade 10s linear infinite;pointer-events:none}
+@keyframes pangeaLogoFade{0%,50%{opacity:1}100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.logo-transition .brand-logo-original{animation:none;opacity:0}}
 </style>
 <style>
